@@ -1,0 +1,53 @@
+# Python
+
+**pycache**/
+*.py[cod]
+
+# Virtual Environments
+
+.venv/
+venv/
+env/
+
+# Environment Variables
+
+.env
+
+# macOS
+
+.DS_Store
+
+# VS Code
+
+.vscode/
+
+# JetBrains IDEs
+
+.idea/
+
+# Logs
+
+*.log
+
+# Pytest
+
+.pytest_cache/
+
+# Type checking
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
